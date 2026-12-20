@@ -34,13 +34,6 @@
 
 ---
 
-## 🌐 如何部署到你自己的 GitHub Pages
-
-1. 在 GitHub 新建公开空仓库（例如 `pde-visual-lab`），将本目录全部文件上传或推送至 `main` 分支；
-2. 打开仓库 **Settings → Pages**；
-3. **Build and deployment** 选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`，点击 **Save**；
-4. 等待约 30–60 秒刷新，即可获得可在电脑、iPad 与手机直接访问的 `https://` 网址。
-
 ---
 
 ## 📄 开源协议
