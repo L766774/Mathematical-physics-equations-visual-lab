@@ -4269,10 +4269,10 @@ function drawM6Strips() {
   const ictx = iObj.ctx, iw = iObj.w, ih = iObj.h;
   ictx.clearRect(0, 0, iw, ih);
 
-  const padL = 34, padR = 16, padT = 16, padB = 24;
+  const padL = 34, padR = 16, padT = 12, padB = 32;
   const xL = padL, xR = iw - padR, pw = xR - xL;
-  const yMid = padT + (ih - padT - padB) * 0.5;
-  const ampPx = (ih - padT - padB) * 0.44;
+  const yMid = padT + (ih - padT - padB) * 0.48;
+  const ampPx = (ih - padT - padB) * 0.40;
 
   // Axis & ±1 reference lines
   ictx.strokeStyle = '#F1F5F9';
@@ -4309,7 +4309,7 @@ function drawM6Strips() {
   ictx.fillStyle = '#0D9488';
   ictx.font = '600 11px -apple-system, "Microsoft YaHei", sans-serif';
   ictx.textAlign = 'center';
-  ictx.fillText(`n 越大，底边输入扰动越趋近于 0（当前 ±${(1 / n).toFixed(3)}）`, xL + pw * 0.5, ih - 8);
+  ictx.fillText(`n 越大，底边输入扰动越趋近于 0（当前 ±${(1 / n).toFixed(3)}）`, xL + pw * 0.5, ih - 7);
 
   // 2) Right 2D strip: Exponential blow-up bar chart (log10 scale) for k = 1..10
   const cGr = document.getElementById('m6GrowthCanvas');
