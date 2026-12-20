@@ -2,8 +2,8 @@
 
 > **少文字、强交互、真 3D、浅色清晰线条** —— 用 7 个实时物理数值求解与 3D 交互实验，把波动方程、热传导方程、拉普拉斯/泊松方程、三类边界条件与适定性还原成肉眼可见的时空物理过程。
 
-🚀 **在线体验（开启 GitHub Pages 后替换为你的链接）**：  
-`https://<你的用户名>.github.io/pde-visual-lab/`
+🚀 **在线体验**：  
+ https://l766774.github.io/Mathematical-physics-equations-visual-lab/
 
 ---
 
